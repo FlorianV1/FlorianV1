@@ -18,7 +18,7 @@
  
 ### What I can build for you
  
-- **Websites and booking sites** you can update yourself
+- **Websites and booking sites** you can manage yourself
 - **Backoffice tools** that replace spreadsheets
 - **Integrations** such as APIs, scrapers and email
  
