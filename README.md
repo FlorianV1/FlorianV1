@@ -2,7 +2,7 @@
  
 # Florian Geense
  
-**I build Laravel apps and the admin panels that run them.**
+**I build Laravel apps and the admin panels that perform.**
  
 [![Portfolio](https://img.shields.io/badge/florianphp.com-111?style=for-the-badge)](https://florianphp.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/floriangeense)
