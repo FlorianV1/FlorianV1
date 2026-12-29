@@ -27,4 +27,4 @@
 - **[Roadtrip Events](https://roadtrip-events.nl)**: bookings, emails and newsletter in one place
 - **[Techno Events](https://technoevents.nl)**: Dutch techno events, collected automatically
  
-Have a project in mind? [Send me a message](https://florianphp.com).
+Have a project in mind? [Send me a message](https://florianphp.com/#contact/).
